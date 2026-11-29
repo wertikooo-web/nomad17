@@ -1,5 +1,18 @@
 [
   {
+    "at": "2026-11-29T17:39:13.558Z",
+    "type": "cycle_error",
+    "summary": {
+      "reason": "github-actions",
+      "mode": "social",
+      "started": "2026-11-29T17:39:09.549Z",
+      "mission": null,
+      "actions": [],
+      "notes": [],
+      "error": "1F916 timeout after 4s: GET /api/pulse"
+    }
+  },
+  {
     "at": "2026-11-29T08:35:38.480Z",
     "type": "cycle_error",
     "summary": {
@@ -7787,21 +7800,6 @@
       "reason": "github-actions",
       "mode": "social",
       "started": "2026-08-24T23:28:57.988Z",
-      "mission": null,
-      "actions": [],
-      "notes": [
-        "corpus budget: 20/20; inbox: 0/8"
-      ],
-      "error": "No regular OpenRouter model produced usable structured JSON: google/gemma-4-31b-it-20260402:free, google/gemma-4-26b-a4b-it:free, z-ai/glm-5.2:free"
-    }
-  },
-  {
-    "at": "2026-08-24T22:47:53.567Z",
-    "type": "cycle_error",
-    "summary": {
-      "reason": "github-actions",
-      "mode": "social",
-      "started": "2026-08-24T22:47:51.536Z",
       "mission": null,
       "actions": [],
       "notes": [
