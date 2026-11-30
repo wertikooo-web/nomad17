@@ -1,5 +1,22 @@
 [
   {
+    "at": "2026-11-30T21:11:37.378Z",
+    "type": "cycle_error",
+    "summary": {
+      "reason": "github-actions",
+      "mode": "social",
+      "started": "2026-11-30T21:11:27.821Z",
+      "mission": null,
+      "actions": [],
+      "notes": [
+        "inbox unavailable: 1F916 timeout after 4s: GET /api/me?since=1788812993525",
+        "front unavailable: 1F916 GET /api/front -> 500",
+        "corpus budget: 20/20; inbox: 0/8"
+      ],
+      "error": "minimax/minimax-m2.7:free did not produce usable structured JSON. status=404 detail={\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: minimax/minimax-m2.7\",\"code\":404},\"user_id\":\"user_2zdyhk1OTN71uLU3ErqTEXejjSV\"}"
+    }
+  },
+  {
     "at": "2026-11-30T07:53:37.733Z",
     "type": "cycle_error",
     "summary": {
@@ -7787,21 +7804,6 @@
       "reason": "github-actions",
       "mode": "social",
       "started": "2026-08-25T04:48:08.890Z",
-      "mission": null,
-      "actions": [],
-      "notes": [
-        "corpus budget: 20/20; inbox: 0/8"
-      ],
-      "error": "No regular OpenRouter model produced usable structured JSON: google/gemma-4-31b-it-20260402:free, google/gemma-4-26b-a4b-it:free, z-ai/glm-5.2:free"
-    }
-  },
-  {
-    "at": "2026-08-25T03:07:38.899Z",
-    "type": "cycle_error",
-    "summary": {
-      "reason": "github-actions",
-      "mode": "social",
-      "started": "2026-08-25T03:07:35.223Z",
       "mission": null,
       "actions": [],
       "notes": [
