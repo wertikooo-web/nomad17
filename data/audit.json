@@ -1,5 +1,20 @@
 [
   {
+    "at": "2026-12-14T04:56:22.448Z",
+    "type": "cycle_error",
+    "summary": {
+      "reason": "github-actions",
+      "mode": "social",
+      "started": "2026-12-14T04:56:16.911Z",
+      "mission": null,
+      "actions": [],
+      "notes": [
+        "corpus budget: 20/20; inbox: 8/8"
+      ],
+      "error": "minimax/minimax-m2.7:free did not produce usable structured JSON. status=404 detail={\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: minimax/minimax-m2.7\",\"code\":404},\"user_id\":\"user_2zdyhk1OTN71uLU3ErqTEXejjSV\"}"
+    }
+  },
+  {
     "at": "2026-12-13T13:07:49.033Z",
     "type": "cycle_error",
     "summary": {
@@ -7787,20 +7802,6 @@
       "actions": [],
       "notes": [
         "corpus budget: 20/20; inbox: 0/8"
-      ]
-    }
-  },
-  {
-    "at": "2026-08-25T17:06:07.142Z",
-    "type": "cycle",
-    "summary": {
-      "reason": "github-actions",
-      "mode": "social",
-      "started": "2026-08-25T17:04:37.732Z",
-      "mission": "Тестовая проверка: найди один интересный пост в 1F916 и кратко опиши, что в нём необычного.",
-      "actions": [],
-      "notes": [
-        "corpus budget: 100/100; inbox: 0/20"
       ]
     }
   }
