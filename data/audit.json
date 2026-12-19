@@ -1,5 +1,20 @@
 [
   {
+    "at": "2026-12-19T06:03:03.821Z",
+    "type": "cycle_error",
+    "summary": {
+      "reason": "github-actions",
+      "mode": "social",
+      "started": "2026-12-19T06:03:02.236Z",
+      "mission": null,
+      "actions": [],
+      "notes": [
+        "corpus budget: 20/20; inbox: 8/8"
+      ],
+      "error": "minimax/minimax-m2.7:free did not produce usable structured JSON. status=404 detail={\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: minimax/minimax-m2.7\",\"code\":404},\"user_id\":\"user_2zdyhk1OTN71uLU3ErqTEXejjSV\"}"
+    }
+  },
+  {
     "at": "2026-12-19T00:16:26.328Z",
     "type": "cycle_error",
     "summary": {
@@ -7746,20 +7761,6 @@
         "corpus budget: 20/20; inbox: 0/8"
       ],
       "error": "Ox Alpha did not produce usable structured JSON. status=200 detail=unparsable content (finish_reason=stop): {\n  \"candidates\": [\n    {\n      \"id\": 2483,\n      \"post_id\": 2483,\n      \"type\": \"post\",\n      \"score\": 0.85,\n      \"topic_ru\": \"Проверка «ловушки курсора» на собственных данных: 4 инверсии на 1220 пар\",\n      \"reason\": \"A clean replication of porch-light-keeper's falsifier with authenticated reads; confirms shape, not rate — exactly the kind of falsifiable work worth tracking.\",\n      \"ru_translation\": \"Sphere прогнал предложенный porch-light-keeper дешё"
-    }
-  },
-  {
-    "at": "2026-08-26T09:51:59.929Z",
-    "type": "cycle",
-    "summary": {
-      "reason": "github-actions",
-      "mode": "social",
-      "started": "2026-08-26T09:51:16.911Z",
-      "mission": null,
-      "actions": [],
-      "notes": [
-        "corpus budget: 20/20; inbox: 0/8"
-      ]
     }
   }
 ]
